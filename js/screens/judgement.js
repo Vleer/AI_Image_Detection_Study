@@ -30,8 +30,8 @@
         '</div>' +
         '<div class="trial__stage">' +
           '<img class="trial__img" id="trialImg" alt="Image to judge" draggable="false">' +
-          '<div class="trial__result hidden" id="trialResult"></div>' +
         '</div>' +
+        '<div class="trial__result hidden" id="trialResult"></div>' +
         '<div class="trial__foot">' +
           '<div class="answers">' +
             btn(1, 'Definitely real') +
@@ -201,9 +201,6 @@
             '<div class="btn-row" style="justify-content:center;margin-top:.75rem">' +
               '<button class="btn btn--primary" id="continueFeedback">Continue</button>' +
             '</div>';
-          // Make the result panel scroll into view so the Continue button is
-          // never hidden behind the image on short viewports.
-          result.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
         }
         var cont = ui.$('#continueFeedback');
         var offFb = null;

@@ -666,7 +666,7 @@ legend { font-weight: 600; font-size: .9rem; padding-inline: .35rem; }
   flex: 1;
   display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto auto;
-  gap: clamp(.6rem, 1.5vh, 1.1rem);
+  gap: clamp(.25rem, .8vh, .5rem);
   width: 100%;
   max-width: 68rem;
   margin-inline: auto;
@@ -720,6 +720,7 @@ legend { font-weight: 600; font-size: .9rem; padding-inline: .35rem; }
 
 .trial__stage {
   min-height: 0;
+  min-width: 0;
   display: grid;
   place-items: center;
   background: var(--stage);
@@ -733,6 +734,8 @@ legend { font-weight: 600; font-size: .9rem; padding-inline: .35rem; }
 .trial__img {
   max-width: 100%;
   max-height: 100%;
+  min-width: 0;
+  min-height: 0;
   width: auto;
   height: auto;
   object-fit: contain;
@@ -744,18 +747,14 @@ legend { font-weight: 600; font-size: .9rem; padding-inline: .35rem; }
 
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 
-.trial__foot { display: grid; gap: .75rem; justify-items: center; }
+.trial__foot { display: grid; gap: .15rem; justify-items: center; }
 
 .trial__result {
-  position: absolute;
-  z-index: 1;
   width: 100%;
   max-width: 44rem;
-  max-height: calc(100% - 1rem);
-  margin-inline: auto;
-  overflow: auto;
+  justify-self: center;
   text-align: center;
-  padding: .75rem 1rem;
+  padding: .4rem .75rem;
   border-radius: var(--radius);
   background: var(--bg-elev);
   border: 1px solid var(--line);
@@ -766,7 +765,7 @@ legend { font-weight: 600; font-size: .9rem; padding-inline: .35rem; }
 .trial__result.hidden { display: none; }
 
 .trial__result-text {
-  font-size: var(--step-1);
+  font-size: var(--step-0);
   font-weight: 700;
 }
 
@@ -858,9 +857,10 @@ legend { font-weight: 600; font-size: .9rem; padding-inline: .35rem; }
 .keyhint {
   display: flex;
   align-items: center;
-  gap: .5rem;
+  gap: .3rem;
   color: var(--text-faint);
-  font-size: .82rem;
+  font-size: .68rem;
+  line-height: 1.15;
   text-align: center;
   flex-wrap: wrap;
   justify-content: center;
@@ -878,6 +878,13 @@ legend { font-weight: 600; font-size: .9rem; padding-inline: .35rem; }
 @media (max-width: 32rem) {
   .keyhint { display: none; }
   .answer__key { display: none; }
+}
+
+@media (max-height: 40rem) {
+  .screen--task { padding-block: .25rem; }
+  .trial { gap: .2rem; }
+  .trial__foot { gap: .1rem; }
+  .answer { padding-block: .35rem; }
 }
 
 /* ------------------------------------------------------- feedback overlay */
