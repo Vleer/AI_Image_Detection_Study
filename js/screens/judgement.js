@@ -27,8 +27,8 @@
         '</div>' +
         '<div class="trial__stage">' +
           '<img class="trial__img" id="trialImg" alt="Image to judge" draggable="false">' +
+          '<div class="trial__result hidden" id="trialResult"></div>' +
         '</div>' +
-        '<div class="trial__result hidden" id="trialResult"></div>' +
         '<div class="trial__foot">' +
           '<div class="answers">' +
             btn(1, 'Definitely real') +

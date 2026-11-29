@@ -43,8 +43,8 @@
       var exportBlock = cfg.allowSelfExport
         ? '<div class="card">' +
             '<h3>Your data</h3>' +
-            '<p class="muted">Everything stayed in this browser. You can keep a copy, and you can wipe ' +
-            'it from this device entirely.</p>' +
+            '<p class="muted">Your session is kept in this browser and uploaded to the study server when available. ' +
+            'You can download a copy or delete the browser copy; deleting it here does not remove a server copy.</p>' +
             '<div class="btn-row">' +
               '<button class="btn" id="dlJson">Download JSON</button>' +
               '<button class="btn" id="dlCsv">Download CSV</button>' +
@@ -79,8 +79,8 @@
             'would have removed the very effect we are measuring. Nothing else about the study was ' +
             'misrepresented, and no images were mislabelled: every piece of feedback you saw was accurate.</p>' +
 
-            '<div class="notice">If you would rather we did not use your responses now that you know the ' +
-            'purpose, you can delete them below and nothing will be kept.</div>' +
+            '<div class="notice">Deleting your data below removes the copy in this browser only. It does not remove ' +
+            'a copy already sent to the study server.</div>' +
           '</div>' +
 
           results +

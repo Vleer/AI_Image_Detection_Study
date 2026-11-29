@@ -21,6 +21,7 @@
             '<div class="consent-text" style="max-height:40vh;overflow:auto;padding:1rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-elev)">' +
               '<!-- TODO: replace with full IRB Appendix B consent text -->' +
               '<p class="muted">[Full informed consent text from IRB Appendix B goes here.]</p>' +
+              '<p>Your demographics, image judgments, questionnaire answers, and basic browser/device information will be sent to the study server when you finish. Deleting your data below removes the copy in this browser only; it does not remove a copy already sent to the server.</p>' +
             '</div>' +
             '<form id="consentForm" novalidate style="margin-top:1.5rem">' +
               '<div style="display:grid;gap:.6rem">' +

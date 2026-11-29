@@ -66,9 +66,12 @@
 
     storageKey: 'rai.session.v1',
 
-    // Optional: POST each completed session as JSON to your own endpoint.
-    // Leave null to keep everything client-side.
-    uploadEndpoint: null,
+    // Send each completed session to the API running alongside this site.
+    // Keep the API on the same host so LAN and Tailscale visitors use the
+    // matching backend address.
+    uploadEndpoint: global.location.hostname
+      ? global.location.protocol + '//' + global.location.hostname + ':3000/sessions'
+      : null,
 
     // Show the participant their own scores at the very end.
     showResultsToParticipant: true,

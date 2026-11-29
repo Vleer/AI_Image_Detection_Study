@@ -448,8 +448,6 @@ legend { font-weight: 600; font-size: .9rem; padding-inline: .35rem; }
 
 .trial__stage {
   min-height: 0;
-  height: 55vh;
-  max-height: 60vh;
   display: grid;
   place-items: center;
   background: var(--bg-elev);
@@ -461,7 +459,7 @@ legend { font-weight: 600; font-size: .9rem; padding-inline: .35rem; }
 
 .trial__img {
   max-width: 100%;
-  max-height: 55vh;
+  max-height: 100%;
   width: auto;
   height: auto;
   object-fit: contain;
@@ -476,9 +474,13 @@ legend { font-weight: 600; font-size: .9rem; padding-inline: .35rem; }
 .trial__foot { display: grid; gap: .75rem; justify-items: center; }
 
 .trial__result {
+  position: absolute;
+  z-index: 1;
   width: 100%;
   max-width: 44rem;
+  max-height: calc(100% - 1rem);
   margin-inline: auto;
+  overflow: auto;
   text-align: center;
   padding: .75rem 1rem;
   border-radius: var(--radius);
