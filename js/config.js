@@ -4,6 +4,9 @@
   'use strict';
 
   var RAI = global.RAI = global.RAI || {};
+  var apiBaseUrl = global.location.hostname
+    ? global.location.protocol + '//' + global.location.hostname + ':3000'
+    : null;
 
   RAI.config = {
     /* ---------------------------------------------------------- stimuli */
@@ -66,12 +69,12 @@
 
     storageKey: 'rai.session.v1',
 
-    // Send each completed session to the API running alongside this site.
-    // Keep the API on the same host so LAN and Tailscale visitors use the
-    // matching backend address.
-    uploadEndpoint: global.location.hostname
-      ? global.location.protocol + '//' + global.location.hostname + ':3000/sessions'
-      : null,
+    // Send completed sessions to the API running alongside this site.
+    uploadEndpoint: apiBaseUrl ? apiBaseUrl + '/sessions' : null,
+
+    // Endpoint returning { "0.2": n, "0.5": n, "0.8": n } so conditions are
+    // balanced across participants. Falls back to localStorage if null.
+    conditionCountsEndpoint: apiBaseUrl ? apiBaseUrl + '/condition-counts' : null,
 
     // Show the participant their own scores at the very end.
     showResultsToParticipant: true,
